@@ -70,3 +70,7 @@ rigenera e ripubblica in un paio di minuti. Si può caricare in anticipo: ogni G
 calendario (la `start_date` più bassa di `calendar.txt`); i vecchi zip si cancellano quando il loro periodo è passato.
 
 **Dal computer** (serve solo Python 3): `python3 sito-mappe/build_data.py [percorso/GTFS.zip]`
+
+## Versione per cellulari
+
+Stessa pagina e stesso indirizzo: fino a 760 px di larghezza (o su telefono in orizzontale) `template.html` mostra una vista alla volta (Linee, Mappa, Orari) con la barra in basso. La condizione è scritta due volte, nel foglio di stile e in `MOB` nello script: vanno cambiate insieme.
